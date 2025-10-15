@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "277337709485",
+    "project_id": "fir-auth-uts",
+    "storage_bucket": "fir-auth-uts.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277337709485:android:b85441526c07d3dd7c9f24",
+        "android_client_info": {
+          "package_name": "com.example.uts_firebase_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmR1iCuSFk2hoxsVob-vVmentbYmAWFfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
